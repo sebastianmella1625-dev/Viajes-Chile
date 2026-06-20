@@ -1,0 +1,40 @@
+body {
+    font-family: 'Open Sans', sans-serif;
+    background-color: #000000;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.bg-info, .btn-info {
+    background-color: #0dcaf0 !important;
+}
+
+.navbar {
+    transition: background-color 0.5s ease;
+    background-color: transparent !important;
+}
+
+.navbar-scrolled {
+    background-color: #0dcaf0 !important;
+}
+
+.imagen-tarjeta {
+    height: 180px;
+    object-fit: cover;
+}
+
+.carousel-item img {
+    height: 100vh;
+    object-fit: cover;
+}
+
+.redes-sociales a {
+    transition: color 0.3s ease;
+}
+
+.redes-sociales a:hover {
+    color: #000000 !important;
+}
+
